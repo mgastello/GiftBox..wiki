@@ -16,7 +16,7 @@
 * index on `session_token, unique: true`
 * `has_many wishlists`
 * `has_many wishlist_items`
-* `has_many followers`
+* `has_many followees`
 * `has_many following`
 
 ## `follows`
@@ -29,9 +29,9 @@
 |`updated_at`|datetime|not null|
 * `follower_id references users`
 * `follows_id references users`
-* index on `[:follower_id, :follows_id], unique: true`
+* index on `[:follower_id, :followee_id], unique: true`
 * index on `follower_id`
-* index on `follows_id`
+* index on `followee_id`
 * `belongs_to user`
 
 ## `wishlists`

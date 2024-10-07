@@ -28,10 +28,10 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `follower_id references users`
-* `followee_id references users`
-* index on `[:follower_id, :followee_id], unique: true`
+* `follows_id references users`
+* index on `[:follower_id, :follows_id], unique: true`
 * index on `follower_id`
-* index on `followee_id`
+* index on `follows_id`
 * `belongs_to user`
 
 ## `wishlists`
